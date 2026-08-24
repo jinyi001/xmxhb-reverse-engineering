@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.jsonl
+*.csv
+*.apk
+*.log
+.env
+.env.*
+mi_token*
+node_modules/
+.next/
+dist/
+.vinext/
+.wrangler/
+
